@@ -1,0 +1,238 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 3359 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 48 745 Tm
+(RIZVI RIYAZ) Tj
+/F2 10 Tf
+1 0 0 1 48 725 Tm
+(AI & AUTOMATION ENGINEER | AGENTIC & GENERATIVE AI) Tj
+/F1 9.5 Tf
+1 0 0 1 48 710 Tm
+(+971 54 175 0348 | rizviiiriyaz@gmail.com) Tj
+/F2 11 Tf
+1 0 0 1 48 692 Tm
+(PROFILE) Tj
+/F1 9.5 Tf
+1 0 0 1 48 677 Tm
+(AI & Automation Engineer who designs, builds and deploys AI-powered products for real customers) Tj
+/F1 9.5 Tf
+1 0 0 1 48 664.5 Tm
+(in fleet and telematics. Builds agentic LLM assistants that turn natural-language questions into) Tj
+/F1 9.5 Tf
+1 0 0 1 48 652 Tm
+(live data lookups, automates reporting and operational workflows, and ships production systems on) Tj
+/F1 9.5 Tf
+1 0 0 1 48 639.5 Tm
+(AWS with Docker. B.E. in Computer Science \(AI & ML\), with hands-on experience across LLMs,) Tj
+/F1 9.5 Tf
+1 0 0 1 48 627 Tm
+(prompt engineering, deep learning, computer vision and full-stack engineering in Python, FastAPI,) Tj
+/F1 9.5 Tf
+1 0 0 1 48 614.5 Tm
+(React and PostgreSQL.) Tj
+/F2 11 Tf
+1 0 0 1 48 596.5 Tm
+(EXPERIENCE) Tj
+/F2 9.5 Tf
+1 0 0 1 48 581.5 Tm
+(Software Engineer \(AI & Automation\) - ATS \(May 2026 - Present\)) Tj
+/F1 9.5 Tf
+1 0 0 1 56 568.5 Tm
+(- Designing and building ATS-AI, an OpenAI-powered agentic assistant that turns natural-language) Tj
+/F1 9.5 Tf
+1 0 0 1 56 556 Tm
+(  fleet questions into live Wialon API lookups and answers grounded in real telematics data.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 543.5 Tm
+(- Engineered a multi-tenant fleet intelligence platform \(Python, FastAPI, React, Supabase/PostgreSQL\)) Tj
+/F1 9.5 Tf
+1 0 0 1 56 531 Tm
+(  with live tracking, idle analytics, driver performance and vehicle health modules.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 518.5 Tm
+(- Automated fleet reporting and analytics through Wialon API integrations and report templates.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 506 Tm
+(- Own deployment end to end on AWS EC2 with Docker Compose, Caddy, Supabase Vault, and 800+ tests.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 493.5 Tm
+(- Work directly with customers to gather requirements, demo features and ship improvements.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 477.5 Tm
+(Full Stack Development with DevOps Intern - QSpiders \(Jan 2026 - Apr 2026\)) Tj
+/F1 9.5 Tf
+1 0 0 1 56 464.5 Tm
+(- Developed end-to-end applications using modern frontend and backend technologies.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 452 Tm
+(- Worked with CI/CD pipelines, version control, and deployment workflows.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 439.5 Tm
+(- Built scalable and efficient full-stack applications through hands-on projects.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 423.5 Tm
+(Generative AI Intern - System Tron \(Sep 2025 - Nov 2025\)) Tj
+/F1 9.5 Tf
+1 0 0 1 56 410.5 Tm
+(- Built AI-based solutions using large language models for automation.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 398 Tm
+(- Applied prompt engineering techniques to improve model performance.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 385.5 Tm
+(- Explored real-world applications of generative AI in workflow optimization.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 369.5 Tm
+(Data Science & Analytics Intern - Future Interns \(July 2025 - Aug 2025\)) Tj
+/F1 9.5 Tf
+1 0 0 1 56 356.5 Tm
+(- Analyzed 3+ datasets using Pandas and NumPy to identify trends and actionable insights.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 344 Tm
+(- Built data visualizations and dashboards to support data-driven decision-making.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 331.5 Tm
+(- Developed predictive models and automated reporting workflows.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3180 >>
+stream
+BT
+/F2 11 Tf
+1 0 0 1 48 745 Tm
+(PROJECTS) Tj
+/F2 9.5 Tf
+1 0 0 1 48 730 Tm
+(ATS-AI - Agentic AI Assistant for Fleet Operations) Tj
+/F1 9.5 Tf
+1 0 0 1 56 717 Tm
+(- Python agentic assistant on OpenAI models querying live Wialon API telematics data.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 704.5 Tm
+(- Stores conversation history in SQLite; lean single-account architecture for rapid iteration.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 689.5 Tm
+(Multi-Tenant Fleet Management Platform - ATS) Tj
+/F1 9.5 Tf
+1 0 0 1 56 676.5 Tm
+(- Customer-isolated fleet platform with per-customer Wialon connections and onboarding admin console.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 664 Tm
+(- Secured customer API tokens with Supabase Vault; managed staging & production migrations.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 651.5 Tm
+(- Traced an idle-time mismatch between Wialon and dashboard to a report-template threshold.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 636.5 Tm
+(Smart Hospital Management: AI-Driven Chest X-Ray Diagnosis and Reporting) Tj
+/F1 9.5 Tf
+1 0 0 1 56 623.5 Tm
+(- CNN-based deep learning diagnosis system with FastAPI backend and automated report generation.) Tj
+/F1 9.5 Tf
+1 0 0 1 56 611 Tm
+(- Flutter client for X-ray submission, displaying AI predictions and LLM diagnostic reports.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 596 Tm
+(AI-Based Assistive Object Detection System) Tj
+/F1 9.5 Tf
+1 0 0 1 56 583 Tm
+(- Real-time computer vision object detection \(90-95% accuracy\) with text-to-speech alerts.) Tj
+/F2 11 Tf
+1 0 0 1 48 565 Tm
+(SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 550 Tm
+(Agentic & Generative AI: OpenAI API, AI Agents, LLM Applications, Prompt Engineering) Tj
+/F1 9.5 Tf
+1 0 0 1 48 537.5 Tm
+(Automation & Integration: Workflow & Report Automation, API Integration \(Wialon\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 525 Tm
+(AI & ML: TensorFlow, Keras, Scikit-learn, Deep Learning, Computer Vision, CNN) Tj
+/F1 9.5 Tf
+1 0 0 1 48 512.5 Tm
+(Languages: Python, JavaScript, C, Java, C++) Tj
+/F1 9.5 Tf
+1 0 0 1 48 500 Tm
+(Frontend & Backend: React, FastAPI, Node.js, Express.js, Flutter, HTML, CSS, REST APIs) Tj
+/F1 9.5 Tf
+1 0 0 1 48 487.5 Tm
+(Databases: PostgreSQL, Supabase, SQLite, MySQL, MongoDB, SQL) Tj
+/F1 9.5 Tf
+1 0 0 1 48 475 Tm
+(Cloud & DevOps: AWS EC2, Docker, Docker Compose, Caddy, CI/CD, Staging & Production) Tj
+/F1 9.5 Tf
+1 0 0 1 48 462.5 Tm
+(Data Analysis & Tools: Pandas, NumPy, EDA, Git, GitHub, Postman, Vitest, Streamlit) Tj
+/F1 9.5 Tf
+1 0 0 1 48 450 Tm
+(Currently Learning: LangGraph, RAG, n8n, Local LLMs \(Ollama\)) Tj
+/F2 11 Tf
+1 0 0 1 48 432 Tm
+(EDUCATION) Tj
+/F1 9.5 Tf
+1 0 0 1 48 417 Tm
+(B.E - Computer Science \(AI & ML\) - MITE | Nov 2022 - May 2026 | CGPA: 8.18) Tj
+/F1 9.5 Tf
+1 0 0 1 48 404.5 Tm
+(AISSCE \(CBSE\) - APS Cannanore | Aug 2020 - Apr 2022 | Grade: 81.2%) Tj
+/F1 9.5 Tf
+1 0 0 1 48 392 Tm
+(AISSE \(CBSE\) - APS Cannanore | Jul 2018 - Feb 2020 | Grade: 86.4%) Tj
+/F2 11 Tf
+1 0 0 1 48 374 Tm
+(CERTIFICATIONS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 359 Tm
+(- One Million Prompters \(June 2026\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 346.5 Tm
+(- Full Stack Python Development \(Jan 2026\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 334 Tm
+(- The Complete Prompt Engineering for AI Bootcamp \(Sep 2025\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 321.5 Tm
+(- Core Concepts of C \(Feb 2024\)) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000003628 00000 n 
+0000003764 00000 n 
+0000006996 00000 n 
+0000007132 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+7181
+%%EOF

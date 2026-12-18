@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --shell-bg: #efe9de;
+  --shell-surface: #f4efe6;
+  --shell-elevated: #e8ddcc;
+  --editor-bg: #f8f7f3;
+  --editor-card: #ffffff;
+  --editor-card-hover: #f3eee4;
+  --tab-inactive: #e8ddcc;
+  --tab-active: #f8f7f3;
+  --tab-active-border: #171717;
+  --border-subtle: #e2dacb;
+  --border-strong: #cfc3af;
+  --text-primary: #171717;
+  --text-secondary: #292929;
+  --text-muted: #6f6b64;
+  --accent: #6e593d;
+  --accent-fill: #d6c3a5;
+  --accent-soft: #e8ddcc;
+  --accent-fg: #171717;
+  --code-bg: #ffffff;
+  --code-gutter: #88847d;
+  --selection-bg: rgba(214, 195, 165, 0.45);
+  --hover-bg: rgba(23, 23, 23, 0.05);
+  --active-row-bg: #e8ddcc;
+  --status-bg: #e8ddcc;
+  --status-fg: #171717;
+}
+
+@theme inline {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--editor-bg);
+  color: var(--text-primary);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--text-primary);
+}
+
+/* Custom minimalist scrollbars matching light VS Code palette */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(136, 132, 125, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(110, 89, 61, 0.55);
+}
+
+@keyframes tabEnter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes panelFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-tab-enter {
+  animation: tabEnter 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-panel-fade {
+  animation: panelFade 150ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-tab-enter,
+  .animate-panel-fade {
+    animation: none;
+  }
+}
